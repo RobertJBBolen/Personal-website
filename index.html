@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Robert JB Bolen - Personal Portfolio</title>
+    <title>Robert JB Bolen - Personal Introduction Website</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Hero Header -->
+    <!-- Header -->
     <header class="hero-header" id="home">
         <nav class="navbar">
             <div class="logo">ROBERT JB BOLEN</div>
@@ -28,10 +28,9 @@
         </div>
     </header>
 
-    <!-- Main Editorial Container -->
+    <!-- Main Page -->
     <main class="editorial-container">
 
-        <!-- INTRO SECTION (Fades in on scroll) -->
         <section class="editorial-banner scroll-reveal">
             <span class="editorial-subtitle">WELCOME</span>
             <h2 class="banner-title">A Journey Through My World</h2>
@@ -43,7 +42,7 @@
             </div>
         </section>
 
-        <!-- Block 1: About Me -->
+        <!-- About Me -->
         <section id="about" class="editorial-row scroll-reveal">
             <div class="editorial-media">
                 <img src="profile.png" alt="Robert JB Bolen" class="feature-img1">
@@ -57,7 +56,7 @@
             </div>
         </section>
 
-        <!-- Block 2: Career Goals -->
+        <!-- Career Goals -->
         <section id="goals" class="editorial-row reverse scroll-reveal">
             <div class="editorial-media">
                 <img src="still-life-graphic-design-studio_23-2151320694.avif" alt="Workspace and Goals" class="feature-img">
@@ -71,7 +70,7 @@
             </div>
         </section>
 
-        <!-- Block 3: Skills -->
+        <!-- Skills and Educ bg -->
         <section id="skills" class="editorial-row scroll-reveal">
             <div class="editorial-media">
                 <img src="programming.jpg" alt="Education and Skills" class="feature-img">
@@ -80,7 +79,7 @@
                 <h2 class="editorial-title">Education & Skills</h2>
                 <h3 class="editorial-subtitle">Academic Background & Technical Capabilities</h3>
 
-                <!-- Education List -->
+                <!-- Education bg -->
                 <div class="edu-list">
                     <div class="edu-item">
                         <strong class="edu-degree">Bachelor of Science in Information Technology</strong>
@@ -112,7 +111,7 @@
             </div>
         </section>
 
-        <!-- Block 4: Personal Life -->
+        <!-- Personal Life -->
         <section id="hobbies" class="editorial-row reverse scroll-reveal">
             <div class="editorial-media">
                 <img src="wallpapersden.com_genshin-impact-2019_1920x1080.jpg" alt="Hobbies and Personal Interests" class="feature-img">
@@ -126,7 +125,6 @@
             </div>
         </section>
 
-        <!-- OUTRO SECTION (Fades in on scroll before footer) -->
         <section class="editorial-banner scroll-reveal">
             <div class="divider-dots">
                 <span></span><span></span><span></span>
@@ -136,8 +134,8 @@
 
     </main>
 
-    <!-- Full-Width Footer with Functional Contact Links -->
-       <!-- Full-Width Footer with Contact Information -->
+    
+       <!-- Footer -->
         <footer id="contact" class="footer-section">
             <div class="footer-container">
                 <div class="footer-content">
@@ -146,17 +144,15 @@
                     <p>Have a question or want to connect? Here is my contact information:</p>
                     
                     <div class="footer-links">
-                        <!-- 1. Email (Non-clickable display badge) -->
+        
                         <span class="footer-info-badge">
                             robertjbbolen@gmail.com
                         </span>
-
-                        <!-- 2. Phone Number (Non-clickable display badge) -->
+                        
                         <span class="footer-info-badge">
                             +63 949 731 0485
                         </span>
 
-                        <!-- 3. Facebook Link (Clickable) -->
                         <a href="https://www.facebook.com/robert.jb.bolen/" target="_blank" rel="noopener noreferrer" class="footer-btn">
                             Facebook
                         </a>
@@ -169,9 +165,9 @@
             </div>
         </footer>
 
-    <!-- JavaScript: Active Scroll Navigation & Scroll Reveal Observer -->
+    <!-- Script -->
     <script>
-        // 1. Navigation Active State on Scroll
+        
         const sections = document.querySelectorAll("section[id], footer[id]");
         const navLinks = document.querySelectorAll(".nav-link");
 
@@ -192,7 +188,6 @@
             });
         });
 
-        // 2. Scroll Reveal Observer (Animates elements when scrolled into view)
         const revealObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
